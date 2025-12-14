@@ -1,0 +1,45 @@
+# CORE ML/NLP LIBRARIES
+# ----------------------------------------------------------------------
+# Hugging Face Transformers: To download and use the ParsBERT model (AutoModel/AutoTokenizer)
+transformers
+
+# PyTorch: The backend framework for ParsBERT (Transformers uses it by default)
+# We specify the CPU version for easier deployment/testing without a GPU
+torch==2.3.1+cpu --index-url https://download.pytorch.org/whl/cpu
+
+# Scikit-learn: For the fast, small classifier (Logistic Regression, etc.)
+scikit-learn
+# Joblib: For saving and loading the trained Scikit-learn model
+joblib
+
+# Data handling and numerical operations
+pandas
+numpy
+
+# PERSIAN NLP (Normalization & Cleaning)
+# ----------------------------------------------------------------------
+# Hazm: The standard library for Persian preprocessing (Normalization, tokenization)
+# We need this for text_cleaner.py
+hazm
+
+# DadmaTools is a great alternative/complement for normalization/cleaning if needed, but hazm is usually sufficient for initial cleaning.
+# dadmatools 
+
+# DEPLOYMENT / API (FastAPI)
+# ----------------------------------------------------------------------
+# FastAPI: The modern, fast web framework for the API layer (app/main.py)
+fastapi
+# Uvicorn: The high-performance ASGI server to run FastAPI
+uvicorn[standard]
+
+# PRODUCTION / MONITORING (for later stages - Prometheus/Kafka)
+# ----------------------------------------------------------------------
+# Prometheus Instrumentator: For exposing metrics from FastAPI (Health, Latency, RPS)
+prometheus-fastapi-instrumentator
+# AI Kafka Client: For asynchronous reading/writing to Kafka (if you implement the streaming architecture later)
+aiokafka
+
+# DEVELOPMENT / UTILITIES
+# ----------------------------------------------------------------------
+# IPython/Jupyter: For development notebooks (notebooks/ folder)
+ipykernel
