@@ -1,0 +1,35 @@
+# --- Python & Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# --- Distribution ---
+build/
+dist/
+*.egg-info/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- Data (Crucial) ---
+# Ignore actual data files but keep the directory structure
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Models (Heavy Artifacts) ---
+# Don't commit trained models (regenerate or download them)
+models/*.joblib
+models/*.pkl
+models/*.bin
+!models/.gitkeep
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+*.log
